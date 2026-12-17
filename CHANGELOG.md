@@ -1,5 +1,34 @@
 # Changelog
 
+## [2.0.0](https://github.com/career-ops-hq/career-ops/compare/career-ops-v2.0.0...career-ops-v2.0.0) (2026-12-17)
+
+
+### Features
+
+* **comeet:** read the careers-api token from the public careers page ([#9242](https://github.com/career-ops-hq/career-ops/issues/9242)) ([43908a3](https://github.com/career-ops-hq/career-ops/commit/43908a3634cfa3908da4e88948865e24023cb8e4))
+* **dashboard:** add a Norwegian Bokmål (nb) UI language ([#9378](https://github.com/career-ops-hq/career-ops/issues/9378)) ([518c743](https://github.com/career-ops-hq/career-ops/commit/518c743347b168c09e45508969357123425405aa))
+* **registry:** add career-ops-plugin-job-alerts ([#8238](https://github.com/career-ops-hq/career-ops/issues/8238)) ([bf41ace](https://github.com/career-ops-hq/career-ops/commit/bf41ace2470dacaaee2ff3ff86199bd4b91eaa9a))
+
+
+### Bug Fixes
+
+* **avature:** read and page FolderDetail boards ([#9237](https://github.com/career-ops-hq/career-ops/issues/9237)) ([839db79](https://github.com/career-ops-hq/career-ops/commit/839db79443b5e343b3bb1a8c9e8792168a0f1b0b))
+* **ci-approve:** skip Copilot agent runs and stop failing the pass on a single 403 ([#8998](https://github.com/career-ops-hq/career-ops/issues/8998)) ([c07297e](https://github.com/career-ops-hq/career-ops/commit/c07297e41ca9f612fa5bcb4c990f80e02dd1c2fe))
+* **comp-fields:** don't read a sign-on or other bonus figure as the pay ([#9233](https://github.com/career-ops-hq/career-ops/issues/9233)) ([1296498](https://github.com/career-ops-hq/career-ops/commit/12964980f48ce327e9e47d252456b8d35e78fca5))
+* **comp-fields:** keep the top of a salary range next to a signing bonus ([#9412](https://github.com/career-ops-hq/career-ops/issues/9412)) ([6ea8651](https://github.com/career-ops-hq/career-ops/commit/6ea86515c47727e549b46bf9118c9eb2fc272a34))
+* **comp-fields:** read a work schedule as no pay period on every path ([#9226](https://github.com/career-ops-hq/career-ops/issues/9226)) ([c950027](https://github.com/career-ops-hq/career-ops/commit/c950027371853872ccddacdbdb653939a60c3fb8))
+* **confirm-at-employer:** require employer confirmation for Getro and other job-board URLs ([#8865](https://github.com/career-ops-hq/career-ops/issues/8865)) ([1f35b95](https://github.com/career-ops-hq/career-ops/commit/1f35b959d17caa410bf699ad561a427fb67ce017))
+* **cv-title-check:** report unreadable canonical CV files ([#8933](https://github.com/career-ops-hq/career-ops/issues/8933)) ([585fc49](https://github.com/career-ops-hq/career-ops/commit/585fc4995edc34feb757aa18c144f3ddfc5557bd))
+* **jd:** keep a posting's street address in the JD location line ([#9183](https://github.com/career-ops-hq/career-ops/issues/9183)) ([9c1c17a](https://github.com/career-ops-hq/career-ops/commit/9c1c17a55796561371c8916e414d3704dc891aaf))
+* **jd:** keep the city when a posting's street has a line break ([#9411](https://github.com/career-ops-hq/career-ops/issues/9411)) ([97a343b](https://github.com/career-ops-hq/career-ops/commit/97a343bc0966310d134a6758ffbd2b7d424486e8))
+* **node:** raise the Node floor to 22.19 for undici 8 and run shard 1 on it in CI ([#9134](https://github.com/career-ops-hq/career-ops/issues/9134)) ([bdf0e97](https://github.com/career-ops-hq/career-ops/commit/bdf0e97c32da1f0592a53b876e1e91f79eb803e7))
+* **providers/getonbrd:** label remote_local jobs with their allowed countries ([#9255](https://github.com/career-ops-hq/career-ops/issues/9255)) ([0ced3e5](https://github.com/career-ops-hq/career-ops/commit/0ced3e5009fcec2e792a6f216855324ce2e37169))
+* **release:** pin the marketplace to the release tag; refuse publish-npm off a tag ([#9132](https://github.com/career-ops-hq/career-ops/issues/9132)) ([c362f8c](https://github.com/career-ops-hq/career-ops/commit/c362f8ccd199cdf362e56ef1802979b46941d653))
+* **role-matcher:** read Jr./Sr./Snr as seniority words in roleFuzzyMatch ([#8379](https://github.com/career-ops-hq/career-ops/issues/8379)) ([0917491](https://github.com/career-ops-hq/career-ops/commit/09174919483de097a5a5e4204f67f7350d80aef6))
+* **shift:** look up a match's sentence instead of rescanning the text ([#9230](https://github.com/career-ops-hq/career-ops/issues/9230)) ([b82079d](https://github.com/career-ops-hq/career-ops/commit/b82079db1ac47de2cfa694d12508c698231f4da9))
+* **shift:** read three more negations of a shift word ([#9174](https://github.com/career-ops-hq/career-ops/issues/9174)) ([7359d8b](https://github.com/career-ops-hq/career-ops/commit/7359d8b52a39243c234fdfdb5024ea99e5e6a967))
+* **tracker:** read indented and tab-separated rows in merge-tracker and verify-pipeline ([#9271](https://github.com/career-ops-hq/career-ops/issues/9271)) ([0dcef98](https://github.com/career-ops-hq/career-ops/commit/0dcef98c4b1b956c67f9cd90cc2408e455dd8135))
+
 ## [2.0.0](https://github.com/career-ops-hq/career-ops/compare/career-ops-v1.41.0...career-ops-v2.0.0) (2026-12-16)
 
 
